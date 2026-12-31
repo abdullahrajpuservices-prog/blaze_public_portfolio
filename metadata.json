@@ -1,0 +1,6 @@
+{
+  "name": "BLAZE — Roblox Developer Portfolio",
+  "description": "One-page portfolio showcasing Roblox 3D modeling, UI design, scripting, and builds by BLAZE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
